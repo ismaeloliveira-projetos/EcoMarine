@@ -1,36 +1,143 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+EcoMarine
 
-## Getting Started
+EcoMarine é uma aplicação web interativa que visa conscientizar sobre o impacto do lixo nos oceanos e a conservação das espécies marinhas. A plataforma combina:
 
-First, run the development server:
+Um mapa interativo com dados de poluição plástica e espécies em risco;
 
-```bash
+Um dashboard com gráficos mostrando toneladas de lixo por região e espécies ameaçadas;
+
+Um fórum para biólogos, estudantes e entusiastas compartilharem ideias e discutir soluções.
+
+Tecnologias Utilizadas
+
+Next.js 13 (App Router) com TypeScript
+
+React + React Hooks
+
+Tailwind CSS para estilização responsiva
+
+React Leaflet para mapas interativos
+
+Recharts para gráficos de barras
+
+Vercel/Next.js para hospedagem (opcional)
+
+Funcionalidades
+Mapa Interativo
+
+Bolhas vermelhas representam toneladas de plástico por região.
+
+Marcadores circulares indicam espécies em risco com cores de acordo com a ameaça.
+
+Botões de controle para mostrar/ocultar plástico e espécies.
+
+Fundo de página estilo oceano com overlay semi-transparente.
+
+Dashboard
+
+Cards com métricas principais: total de plástico, espécies em perigo, regiões monitoradas.
+
+Gráficos de barras com dados de plástico e espécies por região.
+
+Estilo clean e cores acessíveis para melhor leitura.
+
+Fórum
+
+Usuários podem criar posts com título e conteúdo.
+
+Postagens aparecem em uma lista reversa (mais recentes primeiro).
+
+Interface com cores harmonizadas à paleta do site (fundo semi-transparente + texto legível).
+
+Mensagem de confirmação ao enviar post.
+
+Estrutura do Projeto
+
+eco-marine/
+│
+├─ public/
+│   ├─ imagens/
+│   │   ├─ tarta.jpg       # Fundo do mapa
+│   │   └─ lixo.jpg        # Fundo do fórum
+│   └─ ...
+│
+├─ src/
+│   ├─ app/
+│   │   ├─ page.tsx        # Home e mapa interativo
+│   │   ├─ dashboard/
+│   │   │   └─ page.tsx    # Dashboard com gráficos
+│   │   └─ forum/
+│   │       └─ page.tsx    # Página do fórum
+│   │
+│   ├─ components/
+│   │   ├─ impactcard.tsx  # Card de métricas
+│   │   ├─ forumform.tsx   # Formulário do fórum
+│   │   ├─ forumpost.tsx   # Componente de postagem
+│   │   └─ mapleaflet.tsx  # Mapa interativo
+│   │
+│   ├─ data/
+│   │   ├─ plastic.ts       # Dados do lixo
+│   │   └─ species.ts       # Dados das espécies
+│   │
+│   └─ styles/
+│       └─ globals.css
+│
+├─ package.json
+├─ tailwind.config.js
+├─ tsconfig.json
+└─ README.md
+Instalação
+
+Clone o repositório:
+
+git clone https://github.com/seuusuario/eco-marine.git
+cd eco-marine
+
+
+Instale dependências:
+
+npm install
+
+
+Rode o projeto em modo de desenvolvimento:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Abra no navegador:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+http://localhost:3000
 
-## Learn More
+Uso
 
-To learn more about Next.js, take a look at the following resources:
+Mapa: explore regiões clicando nas bolhas ou marcadores para obter mais informações.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Dashboard: visualize o total de plástico e espécies ameaçadas.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Fórum: role para baixo, insira título e comentário e poste para contribuir com a comunidade.
 
-## Deploy on Vercel
+Paleta de Cores
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Fundo do oceano: imagem realista + overlay preto 30%
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Cards: cores suaves (bg-red-50, bg-orange-50, bg-blue-50)
+
+Texto: legível sobre fundo semi-transparente (text-white, text-black)
+
+Botões: destaque azul e transições suaves (bg-blue-600, hover:bg-blue-700)
+
+Próximos Passos / Melhorias
+
+Adicionar autenticação de usuários para fórum.
+
+Salvar posts em um banco de dados (Firebase, Supabase ou PostgreSQL).
+
+Implementar filtragem e busca no fórum.
+
+Melhorar responsividade do mapa e dashboard para dispositivos móveis.
+
+Integrar API de dados ambientais em tempo real.
+
+Licença
+
+Este projeto é open source e pode ser usado para fins educacionais e de conscientização ambiental.
