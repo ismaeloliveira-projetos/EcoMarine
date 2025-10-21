@@ -49,9 +49,11 @@ Postagens aparecem em uma lista reversa (mais recentes primeiro).
 
 Interface com cores harmonizadas à paleta do site (fundo semi-transparente + texto legível).
 
-Mensagem de confirmação ao enviar post.
 
-Estrutura do projeto <img width="326" height="435" alt="Captura de tela 2025-10-21 174032" src="https://github.com/user-attachments/assets/5059a737-73d5-45bf-b72e-e7f00058f0d7" />
+Estrutura do projeto
+
+
+<img width="326" height="435" alt="Captura de tela 2025-10-21 174032" src="https://github.com/user-attachments/assets/5059a737-73d5-45bf-b72e-e7f00058f0d7" />
  
 
 
