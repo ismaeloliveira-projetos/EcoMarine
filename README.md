@@ -51,41 +51,10 @@ Interface com cores harmonizadas à paleta do site (fundo semi-transparente + te
 
 Mensagem de confirmação ao enviar post.
 
-Estrutura do Projeto
+Estrutura do projeto <img width="326" height="435" alt="Captura de tela 2025-10-21 174032" src="https://github.com/user-attachments/assets/5059a737-73d5-45bf-b72e-e7f00058f0d7" />
+ 
 
-eco-marine/
-│
-├─ public/
-│   ├─ imagens/
-│   │   ├─ tarta.jpg       # Fundo do mapa
-│   │   └─ lixo.jpg        # Fundo do fórum
-│   └─ ...
-│
-├─ src/
-│   ├─ app/
-│   │   ├─ page.tsx        # Home e mapa interativo
-│   │   ├─ dashboard/
-│   │   │   └─ page.tsx    # Dashboard com gráficos
-│   │   └─ forum/
-│   │       └─ page.tsx    # Página do fórum
-│   │
-│   ├─ components/
-│   │   ├─ impactcard.tsx  # Card de métricas
-│   │   ├─ forumform.tsx   # Formulário do fórum
-│   │   ├─ forumpost.tsx   # Componente de postagem
-│   │   └─ mapleaflet.tsx  # Mapa interativo
-│   │
-│   ├─ data/
-│   │   ├─ plastic.ts       # Dados do lixo
-│   │   └─ species.ts       # Dados das espécies
-│   │
-│   └─ styles/
-│       └─ globals.css
-│
-├─ package.json
-├─ tailwind.config.js
-├─ tsconfig.json
-└─ README.md
+
 Instalação
 
 Clone o repositório:
