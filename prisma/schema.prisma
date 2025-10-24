@@ -1,0 +1,43 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model ForumPost {
+  id        Int      @id @default(autoincrement())
+  title     String
+  content   String
+  author    String   @default("Usuário")
+  date      DateTime @default(now())
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model PlasticData {
+  id      Int     @id @default(autoincrement())
+  region  String
+  lat     Float
+  lng     Float
+  tonnes  Int
+}
+
+model SpeciesData {
+  id     Int     @id @default(autoincrement())
+  name   String
+  lat    Float
+  lng    Float
+  status String
+}
+
+model ExtinctionByRegion {
+  id         Int    @id @default(autoincrement())
+  region     String
+  endangered Int
+}
